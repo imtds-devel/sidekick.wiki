@@ -28,5 +28,5 @@ _insert bio here_
 
 *Code Contributor*
 
-_insert bio here_
+David works on frontend tasks and is an all around contributor for IMT Device Solutions. He is also the Repair Manager and utilizes sidekick frequently for managing employees.
 
