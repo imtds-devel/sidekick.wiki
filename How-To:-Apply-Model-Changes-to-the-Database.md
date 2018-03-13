@@ -10,6 +10,10 @@ On the **migrations** branch:
 1. Paste the changes to your models
 1. Run `python3 manage.py makemigrations appname`, where `appname` is the name of the folder where the models.py file has been modified (for example, if you're working on the models.py file for the Shifts app, the command would be `python3 manage.py makemigrations shifts`)
 1. Once you've done this for every app that has changes to its models.py file and you're confident that the migrations are ready to be made, run `python3 manage.py migrate`
+1. Once the migration succeeds, make sure you add, commit, and push your changes!
+
+Run `git checkout -` to switch back to your branch.
+- Remember: if you made any changes to the models.py file after pasting it in the migrations branch, you'll need to make them again in your branch for consistency!
  
 **If/When you run into issues**:
 - Check the error messages for details: it's really easy to forget a default parameter or something like that
