@@ -1,1 +1,1 @@
-Documentation for the homebase page goes here
+The homebase page includes the homing beacon, the announcements and events page, and a modal to show the newsletter. 
