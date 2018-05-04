@@ -6,6 +6,12 @@
 
 _insert bio here_
 
+**Jordan Caradonna**
+
+*Intern*
+
+_insert bio here_
+
 **Joshua Wood**
 
 *Code Contributor*
