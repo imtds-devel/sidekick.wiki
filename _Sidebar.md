@@ -12,6 +12,12 @@ _insert bio here_
 
 _insert bio here_
 
+**Chad Ditter**
+
+*Intern*
+
+_insert bio here_
+
 **Joshua Wood**
 
 *Code Contributor*
